@@ -82,17 +82,20 @@ length as read length.
 the number of all possible unique reads. Otherwise a warning will be 
 issued and the correction is chosen arbitrarily.
 
-**Publication:**
+Publication
+-----------
 
 *Bias from removing read duplication in ultra-deep sequencing experiments, Submitted* 
 
-**About:**
+About
+-----
 
 This work is a collaboration between Wanding Zhou and Ken Chen at University of Texas at MD Anderson Cancer Center.
 
 This work was supported in part by the National Cancer Institute (NCI) grant R01CA172652-01 to KC;
 The MD Anderson Odyssey recruitment fellowship to WZ; The MD Anderson Cancer Center Sheikh Khalifa Ben Zayed Al Nahyan Institute of Personalized Cancer Therapy and the National Cancer Institute Cancer Center Support Grant [P30CA016672].
 
-**Disclaimer**
+Disclaimer
+----------
 
 The code is provided "as is", with no guarantee or warranty of any kind.
