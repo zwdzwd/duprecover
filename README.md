@@ -1,5 +1,5 @@
 
-DupRecover is a Maximum Likelihood estimator for sampling-induced read duplication in deep
+DupRecover is a Maximum Likelihood estimator for recovering sampling-induced read duplication in deep
 sequencing experiments.
 
 Quick start
@@ -73,3 +73,18 @@ length as read length.
 6. Please make sure the unique read count is strictly smaller than 
 the number of all possible unique reads. Otherwise a warning will be 
 issued and the correction is chosen arbitrarily.
+
+**Publication:**
+
+*Bias from removing read duplication in ultra-deep sequencing experiments, Submitted* 
+
+**About:**
+
+This work is a collaboration between Wanding Zhou and Ken Chen at University of Texas at MD Anderson Cancer Center.
+
+This work was supported by the National Cancer Institute (NCI) grant R01CA172652-01 to KC;
+The MD Anderson Odyssey recruitment fellowship to WZ; The MD Anderson Cancer Center Sheikh Khalifa Ben Zayed Al Nahyan Institute of Personalized Cancer Therapy and the National Cancer Institute Cancer Center Support Grant [P30CA016672].
+
+**Disclaimer**
+
+The code is provided "as is", with no guarantee or warranty of any kind.
