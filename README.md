@@ -1,10 +1,14 @@
+
+DupRecover is a Maximum Likelihood estimator for sampling-induced read duplication in deep
+sequencing experiments.
+
 **Quick start**
 
-[Install]
+***Install**
 wget http://odin.mdacc.tmc.edu/~wzhou1/duprecover
 chmod u+x duprecover
 
-[Run]
+***Run**
 1. Precompute Stirling number
 $ ./duprecover stirling -o stirling_compute.dat
 
