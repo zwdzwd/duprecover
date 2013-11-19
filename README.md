@@ -30,12 +30,12 @@ $ ./duprecover estimate -r read_count.list -i stirling_compute.dat
 ```
 Each line in read_count.list has the format:
 ```
-<unique read count> <read length>
-<unique read count> <read length>
+<unique read count>   <number of possible reads>
+<unique read count>   <number of possible reads>
 ```
 The output has the format:
 ```
-<unique read count> <read length> <read count correction>
+<unique read count>   <number of possible reads>   <read count correction>
 ```
 
 Help
@@ -82,7 +82,7 @@ issued and the correction is chosen arbitrarily.
 
 This work is a collaboration between Wanding Zhou and Ken Chen at University of Texas at MD Anderson Cancer Center.
 
-This work was supported by the National Cancer Institute (NCI) grant R01CA172652-01 to KC;
+This work was supported in part by the National Cancer Institute (NCI) grant R01CA172652-01 to KC;
 The MD Anderson Odyssey recruitment fellowship to WZ; The MD Anderson Cancer Center Sheikh Khalifa Ben Zayed Al Nahyan Institute of Personalized Cancer Therapy and the National Cancer Institute Cancer Center Support Grant [P30CA016672].
 
 **Disclaimer**
