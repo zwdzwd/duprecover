@@ -1,5 +1,5 @@
 
-DupRecover is a Maximum Likelihood estimator for recovering sampling-induced read duplication in deep
+DupRecover is a Maximum Likelihood estimator for sampling-induced read duplication in deep
 sequencing experiments.
 
 Quick start
