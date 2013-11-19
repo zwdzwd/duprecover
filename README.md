@@ -7,33 +7,43 @@ Quick start
 
 Install
 -------
-wget http://odin.mdacc.tmc.edu/~wzhou1/duprecover
-chmod u+x duprecover
+```
+$ wget https://wanding@bitbucket.org/wanding/duprecover/get/master.zip
+$ chmod u+x duprecover
+```
 
 Run
 ----
-1. Precompute Stirling number
+Precompute Stirling number
+```
 $ ./duprecover stirling -o stirling_compute.dat
+```
 
-2. Estimate sampling-induced read duplication
+Estimate sampling-induced read duplication
+```
 $ ./duprecover estimate -m 50 -l 100 -i stirling_compute.dat
+```
 
 Or use a list as input
+```
 $ ./duprecover estimate -r read_count.list -i stirling_compute.dat
+```
 Each line in read_count.list has the format:
----
+```
 <unique read count> <read length>
 <unique read count> <read length>
----
+```
 The output has the format:
----
+```
 <unique read count> <read length> <read count correction>
----
+```
 
-[Help]
-See ./duprecover {stirling, estimate} -h for detail.
+Help
+----
+See `./duprecover {stirling, estimate} -h` for detail.
 
-[Remarks]
+Remarks
+--------
 1. For single-end reads with single mutation site, each
 correction corresponds to read length (if the read length is fixed
 then there is only one correction for that mutation site).
