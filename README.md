@@ -12,6 +12,10 @@ $ wget https://wanding@bitbucket.org/wanding/duprecover/get/master.zip
 $ chmod u+x duprecover
 ```
 
+Dependency
+----------
+Python 2.6+
+
 Run
 ----
 Precompute Stirling number
