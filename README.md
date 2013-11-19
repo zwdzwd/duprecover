@@ -8,7 +8,9 @@ Quick start
 Install
 -------
 ```
-$ wget https://wanding@bitbucket.org/wanding/duprecover/get/master.zip
+$ wget https://bitbucket.org/wanding/duprecover/get/default.zip
+$ unzip default.zip
+$ cd [unzipped dir]
 $ chmod u+x duprecover
 ```
 
