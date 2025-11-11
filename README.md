@@ -85,7 +85,7 @@ issued and the correction is chosen arbitrarily.
 Publication
 -----------
 
-*Bias from removing read duplication in ultra-deep sequencing experiments, Submitted* 
+Zhou†, Chen, Zhao, Eterovic, Meric-Bernstam, Mills, Chen†. “Bias from removing read duplication in ultra-deep sequencing experiments.” Bioinformatics (2014)
 
 About
 -----
